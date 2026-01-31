@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="loader">
+        <div class="mountain">
+            <div class="sun"></div>
+            <div class="peak peak-1"></div>
+            <div class="peak peak-2"></div>
+            <div class="peak peak-3"></div>
+        </div>
+        <p>Loading Mountains...</p>
+    </div>
+    <div id="content">
+        <header class="header">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 col-md-3">
+                        <div class="header__logo">
+                            <a href=""><img src="IMG/header.png" alt="">
+                                <h1> Beau Montain</h1>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-6 d-none d-md-block"">
+                    <div class=" header__menu">
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#package">Package</a></li>
+                            <li><a href="#ticket">Ticket</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                            <li><a href="#blog">Blog</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-4 col-md-3">
+
+                    <div class="header__button">
+                        <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank"><button><img
+                                    src="IMG/headery.png" alt="">
+                                <p>Youtube</p>
+                            </button></a>
+                    </div>
+                </div>
+                <div class="col-2 d-md-none">
+                    <div class="header__menu">
+                        <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#offcanvasRight" aria-controls="offcanvasRight"><img src="IMG/menu.png"
+                                alt=""></button>
+
+                        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight"
+                            aria-labelledby="offcanvasRightLabel">
+                            <div class="offcanvas-header">
+
+                                <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                    aria-label="Close"><img src="IMG/close.png" alt=""></button>
+                            </div>
+                            <div class="offcanvas-body">
+                                <div class=" header__menu">
+                                    <ul>
+                                        <li><a href="#home">Home</a></li>
+                                        <li><a href="#package">Package</a></li>
+                                        <li><a href="#ticket">Ticket</a></li>
+                                        <li><a href="#about">About Us</a></li>
+                                        <li><a href="#contact">Contact Us</a></li>
+                                        <li><a href="#blog">Blog</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    </header>
+    <section class="home" id="home">
+        <audio id="music" src="audio/øneheart_apathy_FgjA9EuxIlY_140.mp3"></audio>
+        <img src="IMG/homebg.png" alt="" id="homebg">
+        <div class="container">
+            <div class="row align-items-stretch">
+                <div class="col-12">
+                    <div class="home__text" data-aos="fade-up" data-aos-duration="3000">
+                        <h3>THE BEAUTY OF</h3>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <h1 class="home__title" data-aos="fade-up" data-aos-duration="3000">
+                        <span>BEAU MOUNTAIN</span>
+                    </h1>
+                    <img src="IMG/homest.png" alt="" id="homest">
+                    <img src="IMG/homescroll.png" alt="" id="homescroll">
+                </div>
+                <div class="col-12">
+                    <div class="home__button">
+                        <button id="musicBtn"><img id="icon" src="IMG/homeplay.png" alt="play"></button>
+                    </div>
+                </div>
+                <div class="col-sm-3 d-none d-sm-block">
+                    <div class="home__video" data-aos="fade-right" data-aos-duration="2000">
+                        <img src="IMG/homevideo.png" alt="">
+                        <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank" class="home__link">
+                            <p>See Video</p><img src="IMG/next.png" alt="">
+                        </a>
+                        <div class="home__blur">
+                            <h6>Our Facilities</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 d-sm-none">
+                    <div class="home__video" data-aos="fade-right" data-aos-duration="2000">
+                        <img src="IMG/homevideo.png" alt="">
+                        <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank" class="home__link">
+                            <p>See Video</p><img src="IMG/next.png" alt="">
+                        </a>
+                        <div class="home__blur">
+                            <h6>Our Facilities</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8 col-sm-6 d-flex align-items-center">
+                    <div class="home__info" data-aos="fade-down" data-aos-duration="2000">
+                        <h1>Look deep into Beau</h1>
+                        <p>The beautiful mountain view</p>
+                        <h6>A mountain is a part of the earth's crust that is higher<br>than the area around it.
+                            Mountains usually have steep<br>sides that significantly expose the bedrock.</h6>
+                    </div>
+                </div>
+                <div class="col-12 d-sm-none mt-2">
+                    <div class="home__right">
+                        <div class="home__blog" data-aos="zoom-in" data-aos-duration="3000">
+                            <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank" class="home__our">
+                                <p>Our Blog</p><img src="IMG/next.png" alt="">
+                            </a>
+                            <img src="IMG/homeblog.png" alt="" id="homeblog">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-3 d-none d-sm-block">
+                    <div class="home__right">
+                        <div class="home__blog" data-aos="fade-up" data-aos-duration="3000">
+                            <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank" class="home__our">
+                                <p>Our Blog</p><img src="IMG/next.png" alt="">
+                            </a>
+                            <img src="IMG/homeblog.png" alt="" id="homeblog">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-sm-5" data-aos="fade-right" data-aos-duration="3000">
+                    <div class="home__today">
+                        <h1>Today in<br> Beau Mountain</h1>
+                        <div class="home__disp">
+                            <p>Condition</p>
+                            <h5><img src="IMG/homebulut.png" alt="">Cloudy sunny</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-none d-sm-block col-sm-2 col-md-4">
+                </div>
+                <div class="col-6 col-md-4 col-sm-5" data-aos="fade-up" data-aos-duration="3000">
+                    <div class="home__open">
+                        <h1>Opening Hours</h1>
+                    </div>
+                    <div class="home__pm">
+                        <span>Open Today</span>
+                        <h2>09:00 - 06:00 PM</h2>
+                        <img src="IMG/homeline.png" alt="" class="home__line">
+                        <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank" class="home__see">
+                            <p>See all schedule</p><img src="IMG/next.png" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="forecast" id="package">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 order-2 order-md-1">
+                    <div class="forecast__left" data-aos="fade-right" data-aos-duration="3000">
+                        <div class="forecast__disp">
+                            <h2>3 Day</h2>
+                            <h3>Forecast</h3>
+                        </div>
+                        <div class="forecast__boxs">
+                            <div class="forecast__box">
+                                <h1><img src="IMG/forecast1.png" alt="">71°</h1>
+                                <h4>Tuesday</h4>
+                            </div>
+                            <div class="forecast__box">
+                                <h1><img src="IMG/forecast2.png" alt="">68°</h1>
+                                <h4>Wednesday</h4>
+                            </div>
+                            <div class="forecast__box">
+                                <h1><img src="IMG/forecast3.png" alt="">56°</h1>
+                                <h4>Thursday</h4>
+                            </div>
+                        </div>
+                        <p>Bike park access is available via the shuttle service from The Village up to <br>Main Lodge
+                            daily (9AM-5:30PM), the Panorama Gondola (daily) to the <br>summit and Discovery (11) daily.
+                            Stump Alley Express (2) and Canyon <br>Express (16) operate on weekends (Fri-Sun). Bike
+                            rentals are available at <br>the Mountain Center in The Village and at Main Lodge. Please
+                            note e-bikes <br>are only available at the Mountain Center at this time. </p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 order-1 order-md-2">
+                    <div class="forecast__right" data-aos="zoom-in" data-aos-duration="3000">
+                        <img src="IMG/forecastright.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="events" id="blog">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="events__controls">
+                        <div class="events__title">
+                            <span>Events</span>
+                            <h1>Our Facilities</h1>
+                        </div>
+                        <div class="events__control">
+                            <button id="events__prev"><img src="IMG/eventsprev.png" alt=""></button>
+                            <button id="events__next"><img src="IMG/eventsnext.png" alt=""></button>
+                        </div>
+                    </div>
+                    <div class="events__slider" data-aos="zoom-in" data-aos-duration="3000">
+                        <div class="events__slide" data-index="0">
+                            <span>02</span>
+                            <div class="events__links">
+                                <h3>Mountain<br> Biking</h3>
+                                <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank"
+                                    class="events__strelka">
+                                    <p>See details</p><img src="IMG/next.png" alt="">
+                                </a>
+                            </div>
+                            <img class="events__img" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+                        </div>
+                        <div class="events__slide" data-index="1">
+                            <span>03</span>
+                            <div class="events__links">
+                                <h3>Tracking</h3>
+                                <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank"
+                                    class="events__strelka">
+                                    <p>See details</p><img src="IMG/next.png" alt="">
+                                </a>
+                            </div>
+                            <img class="events__img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba">
+                        </div>
+                        <div class="events__slide" data-index="2">
+                            <span>01</span>
+                            <div class="events__links">
+                                <h3>Camping</h3>
+                                <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank"
+                                    class="events__strelka">
+                                    <p>See details</p><img src="IMG/next.png" alt="">
+                                </a>
+                            </div>
+                            <img class="events__img" src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <img src="IMG/aboutbg.png" alt="" class="about__bg">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-sm-5 col-md-6">
+                    <div class="about__left">
+                        <div class="about__box" data-aos="fade-right" data-aos-duration="3000">
+                            <div class="about__link">
+                                <img src="IMG/aboutloc.png" alt="">
+                            </div>
+                            <div class="about__mountain">
+                                <a href="">
+                                    <h3>Beuau <br>Mountain<img src="IMG/aboutleft.png" alt=""></h3>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="about__block" data-aos="fade-down" data-aos-duration="3000">
+                            <h3>Sunday - June 15, 2022</h3>
+                            <div class="about__disp">
+                                <h2>09:40AM</h2>
+                                <h2><img src="IMG/forecast2.png" alt="">68°</h2>
+                            </div>
+                            <img src="IMG/homeline.png" alt="">
+                            <h3>Distance</h3>
+                            <h1>2,8 KM</h1>
+                            <img src="IMG/homeline.png" alt="">
+                            <h3>Height</h3>
+                            <h1>2,400 MDPL</h1>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-7 col-md-6">
+                    <div class="about__right" data-aos="fade-up" data-aos-duration="3000">
+                        <div class="about__titles">
+                            <h5>About</h5>
+                            <h1>Beuau Mountain</h1>
+                        </div>
+                        <p>Bike park access is available via the shuttle service from The Village up to Main
+                            Lodge daily (9AM-5:30PM), the Panorama Gondola (daily) to the summit and Discovery
+                            (11) daily. Stump Alley Express (2) and Canyon Express (16) operate on weekends
+                            (Fri-Sun). Bike rentals are available at the Mountain Center in The Village and at Main
+                            Lodge. Please note e-bikes are only available at the Mountain Center at this time.
+                        </p>
+                        <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank"
+                            class="about__strelka">
+                            <p>Learn More</p><img src="IMG/next.png" alt="">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="ticket" id="ticket">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="ticket__content" data-aos="zoom-in" data-aos-duration="3000">
+                        <img src="IMG/ticketbg.png" alt="" class="ticket__bg">
+                        <div class="ticket__button">
+                            <p>Entrance Ticket</p>
+                            <h1>Beuau M. Ticket</h1>
+                            <p>Always ask for the number of tickets you paid for. the ticket is valid proof of
+                                your
+                                entry into the mountain beuau area</p>
+                            <a href="https://youtu.be/dQw4w9WgXcQ?list=RDdQw4w9WgXcQ" target="_blank"><button><img
+                                        src="IMG/ticketbuy.png" alt="">
+                                    <p>Buy Ticket</p>
+                                </button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-5 order-2 order-md-1">
+                    <div class="footer__socials">
+                        <a href=""><img src="IMG/header.png" alt="">
+                            <h1> Beau Montain</h1>
+                        </a>
+                        <p>A mountain is a part of the earth's crust that is <br>higher than the area around it.
+                            Mountains
+                            usually <br>have steep sides that significantly</p>
+                        </a>
+                        <div class="footer__disp">
+                            <a href=""><img src="IMG/youtube.png" alt=""></a>
+                            <a href=""><img src="IMG/instagram.png" alt=""></a>
+                            <a href=""><img src="IMG/facebook.png" alt=""></a>
+                            <a href=""><img src="IMG/twitter.png" alt=""></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-7 order-1 order-md-3">
+                    <div class="footer__menu">
+                        <div class="footer__card">
+                            <h5>Information</h5>
+                            <a href="">
+                                <p>Facilities</p>
+                            </a>
+                            <a href="">
+                                <p>News</p>
+                            </a>
+                            <a href="">
+                                <p>Events</p>
+                            </a>
+                            <a href="">
+                                <p>blog</p>
+                            </a>
+                        </div>
+                        <div class="footer__card">
+                            <h5>Useful Links</h5>
+                            <a href="#home">
+                                <p>Home</p>
+                            </a>
+                            <a href="#package">
+                                <p>Package</p>
+                            </a>
+                            <a href="#ticket">
+                                <p>Ticket</p>
+                            </a>
+                            <a href="#about">
+                                <p>About Us</p>
+                            </a>
+                        </div>
+                        <div class="footer__card">
+                            <h5>Contact</h5>
+                            <a href="">
+                                <p>Headquarters</p>
+                            </a>
+                            <a href="">
+                                <p>Manager</p>
+                            </a>
+                            <a href="">
+                                <p>Sales</p>
+                            </a>
+                            <a href="">
+                                <p>Why Us</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 order-3 order-md-3">
+                    <div class="footer__line">
+                        <img src="IMG/homeline.png" alt="">
+                    </div>
+                </div>
+                <div class="col-12 order-4 order-md-4">
+                    <div class="footer__bottom">
+                        <p>Copyright ©2022</p>
+                        <div class="footer__last">
+                            <a href="">
+                                <p>Terms</p>
+                            </a>
+                            <a href="">
+                                <p>Privacy</p>
+                            </a>
+                            <a href="">
+                                <p>Policy and Cookie Policy</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script>
+        const cards = document.querySelectorAll('.events__slide');
+        let current = 0;
+
+        function update() {
+            cards.forEach((card, i) => {
+                card.className = 'events__slide';
+
+                if (i === current) {
+                    card.classList.add('active');
+                }
+                else if (i === (current - 1 + cards.length) % cards.length) {
+                    card.classList.add('left');
+                }
+                else if (i === (current + 1) % cards.length) {
+                    card.classList.add('right');
+                }
+            });
+        }
+
+        document.getElementById('events__next').onclick = () => {
+            current = (current + 1) % cards.length;
+            update();
+        };
+
+        document.getElementById('events__prev').onclick = () => {
+            current = (current - 1 + cards.length) % cards.length;
+            update();
+        };
+
+        update();
+    </script>
+    <script>
+        const btn = document.getElementById("musicBtn");
+        const music = document.getElementById("music");
+        const icon = document.getElementById("icon");
+
+        const playImg = "IMG/homeplay.png";
+        const pauseImg = "IMG/pause.png";
+
+        btn.addEventListener("click", () => {
+            if (music.paused) {
+                music.play();
+                icon.src = pauseImg;
+            } else {
+                music.pause();
+                icon.src = playImg;
+            }
+        });
+    </script>
+    <script>
+        window.addEventListener("load", () => {
+            document.getElementById("loader").classList.add("hide");
+        });
+    </script>
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
