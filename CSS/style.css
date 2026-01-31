@@ -2159,10 +2159,6 @@ body {
         width: 250px;
     }
 
-    . span {
-        line-height: 2px;
-    }
-
     .events__img {
         width: 150px;
         height: 150px;
@@ -2586,7 +2582,7 @@ body {
     }
 
     .home__info h6 {
-        font-size: 6.7px;
+        font-size: 6px;
         letter-spacing: 0px;
         line-height: 10px;
     }
@@ -2755,6 +2751,11 @@ body {
     .home__info {
     padding-top: 70px;
 }
-
+.about {
+    height: 650px;
+}
+.ticket {
+    padding: 100px 0px 140px 0px;
+}
 
 }
