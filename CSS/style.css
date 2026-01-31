@@ -725,6 +725,16 @@ body {
     line-height: 25px;
 }
 
+.forecast__right {
+    z-index: 2;
+    position: relative;
+}
+
+.forecast__left {
+    z-index: 2;
+    position: relative;
+}
+
 .forecast__right img {
     width: 100%;
 }
@@ -1693,6 +1703,7 @@ body {
     .container {
         max-width: 768px;
     }
+
     .ticket__button {
         width: 230px;
     }
@@ -1700,6 +1711,7 @@ body {
     #homest {
         top: 8%;
     }
+
     .ticket__button p {
         font-size: 8px;
     }
@@ -2228,6 +2240,7 @@ body {
         width: 24px;
         height: 24px;
     }
+
     .offcanvas .offcanvas-end .show .hiding {
         background: transparent !important;
         opacity: 1 !important;
@@ -2460,7 +2473,7 @@ body {
         padding: 120px 0px 0px 0px;
     }
 
-    
+
 
     .footer__last p {
         font-size: 8px;
@@ -2532,20 +2545,216 @@ body {
     .about__strelka p {
         font-size: 16px;
     }
+
     .ticket__button p {
         font-size: 8px;
         margin-bottom: 5px;
     }
+
     .ticket__button h1 {
         font-size: 20px;
     }
+
     .ticket__button button {
         margin-top: 0;
     }
+
     .ticket__button {
         width: 210px;
     }
+
     .ticket__content {
         padding: 15px;
     }
+}
+
+@media (max-width: 400px) {
+    .container {
+        max-width: 350px;
+    }
+
+    .home__title {
+        font-size: 34px;
+    }
+
+    #homest {
+        top: 3.2%;
+    }
+
+    .home__text h3 {
+        margin-top: 5px;
+    }
+
+    .home__info h6 {
+        font-size: 6.7px;
+        letter-spacing: 0px;
+        line-height: 10px;
+    }
+
+    .home__info h1 {
+        font-size: 18px;
+        margin: 20px 0px 0px 0px;
+    }
+
+    .home__video img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .home__blur {
+        width: 120px;
+    }
+
+    .home__today h1 {
+        font-size: 20px;
+    }
+
+    .home__disp img {
+        height: 20px;
+        width: 20px;
+        margin: 0px 5px 0px 10px;
+    }
+
+    .home__disp p {
+        font-size: 8px;
+        margin-bottom: 9px;
+    }
+
+    .home__open h1 {
+        font-size: 18px;
+    }
+
+    .home__pm h2 {
+        font-size: 15px;
+    }
+
+    .home__see p {
+        font-size: 10px;
+        margin: 5px 0px;
+    }
+
+    .home__link p {
+        font-size: 10px;
+    }
+
+    .home__our p {
+        font-size: 10px;
+    }
+
+    .forecast__left p {
+        font-size: 9px;
+    }
+
+    .events__slide.right {
+        width: 110px;
+        height: 150px;
+        margin-right: 415px;
+    }
+
+    .events__slide.left {
+        width: 110px;
+        height: 150px;
+        margin-left: 415px;
+    }
+
+    .about__disp h2 {
+        font-size: 16px;
+    }
+
+    .about__block h3 {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+
+    .about__block img {
+        width: 135px;
+    }
+
+    .home__see img {
+        width: 30px;
+        height: 15px;
+    }
+
+    .about__block {
+        padding: 10px;
+    }
+
+    .about__right p {
+        line-height: 13px;
+        font-size: 8px;
+        margin: 5px 0px 10px 0px;
+    }
+
+    .about__strelka p {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    .home__pm {
+        height: 130px;
+    }
+
+    .home__see {
+        top: 94px;
+        left: 12px;
+    }
+
+    .home__line {
+        width: 100%;
+        height: 1%;
+    }
+
+    .ticket__button p {
+        line-height: 10px;
+        letter-spacing: 0px;
+    }
+
+    .ticket__button button p {
+        font-size: 10px;
+        margin: 4px 5px;
+    }
+
+    .ticket__button button {
+        padding: 5px;
+    }
+
+    .ticket__button h1 {
+        font-size: 16px;
+    }
+
+    .ticket__button {
+        width: 160px;
+    }
+
+    .ticket__button img {
+        width: 17px;
+        height: 17px;
+    }
+
+    .about__bg {
+        width: 150%;
+        overflow: hidden;
+    }
+
+    .footer__last p {
+        font-size: 7px;
+    }
+
+    .footer__disp img {
+        width: 20px;
+        height: 20px;
+    }
+
+    .footer__disp a {
+        margin-right: 0px;
+        margin-left: 5px;
+    }
+    .footer__last a{
+        margin-left: 10px;
+    }
+    .home__info {
+    padding-top: 70px;
+}
+
+
 }
